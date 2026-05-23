@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Finances_AppAndroitd_.Add"
+             Title="Add">
+    <VerticalStackLayout>
+        <Label
+            Text="Add spending"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            SemanticProperties.HeadingLevel="Level1"/>
+        
+        <Entry
+            x:Name="DescriptionEntry"
+            Placeholder="Description"
+            Keyboard="Text"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            WidthRequest="200"
+            HeightRequest="60"/>
+
+        <Entry
+           x:Name="AmountEntry"
+            Placeholder="Amount"
+            Keyboard="Numeric"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            WidthRequest="200"
+            HeightRequest="60"/>
+        
+        <Entry
+           x:Name="DateEntry"
+            Placeholder="Date"
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            WidthRequest="200"
+            HeightRequest="60"/>
+        
+        <Button
+             Text="Accept" 
+             SemanticProperties.Hint="Accept amount"
+             Clicked="OnAccepter"
+             HorizontalOptions="Center"
+             WidthRequest="200"
+             HeightRequest="60"/>   
+
+    </VerticalStackLayout>
+</ContentPage>

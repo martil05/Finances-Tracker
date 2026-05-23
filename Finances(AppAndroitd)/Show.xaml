@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Finances_AppAndroitd_.Show"
+             Title="Show">
+    <VerticalStackLayout>
+        <Label 
+            Text="All youe expensis: "
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <CollectionView x:Name="ExpenseList" 
+                        ItemsSource="{Binding Expenses}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <VerticalStackLayout Padding="10">
+                        <Label
+                            x:Name="Description"
+                            Text="{Binding Name}"/>
+                        <Label
+                            x:Name="Amount"
+                            Text="{Binding Amount}"/>
+                        <Label
+                            x:Name="Date"
+                            Text="{Binding Date}" />
+                    </VerticalStackLayout>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+        <Button
+                x:Name="Cleare"
+                Text="Clear full data" 
+                SemanticProperties.Hint="Clear full list"
+                Clicked="OnClearer"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                HeightRequest="60"/>
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Finances_AppAndroitd_.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="dotnet_bot.png"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+            <Label
+                Text="Welcome"
+                Style="{StaticResource SubHeadline}" />
+
+            <Button
+                x:Name="Adder"
+                Text="Add" 
+                SemanticProperties.Hint="Add new amount"
+                Clicked="OnAdder"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                HeightRequest="60"/>
+            <Button
+                x:Name="Shower"
+                Text="Show" 
+                SemanticProperties.Hint="Show expenses"
+                Clicked="OnShower"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                HeightRequest="60"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
